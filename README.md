@@ -1,7 +1,12 @@
 # IconPack Maker
 
 IconPack Maker is a Windows desktop application for working with Windows icon packs.
+<img width="541" height="293" alt="d92vkk2-f0f7d915-71a6-4baf-a8ca-b9e89bbc7f20" src="https://github.com/user-attachments/assets/b2eb4468-12c7-459f-9229-37c78d5e5e89" />
 
+With IconPack Maker you can create iconpack installer very fast and easy! just add your res files and create setup!
+you can add any res files you want  in folders: Windows, Program Files, System32, Branding and ect…
+just make sure to add res files with folders like this: Program Files\Windows Media Player\wmplayer.exe.res
+and just one installer support all os: win7/8/10/11, also no need to reboot to change icons!
 ## Package contents
 
 The supplied distribution archive includes:
