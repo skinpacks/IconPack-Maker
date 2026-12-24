@@ -15,7 +15,7 @@ See the [Releases page](https://github.com/skinpacks/IconPack-Maker/releases) fo
 - Creates an icon-pack installer from your `.res` resource files.
 - Lets you organize resources into paths such as `Windows`, `Program Files`, `System32`, and `Branding`.
 - Builds an installer that can include resources from multiple Windows locations.
-- The release description states support for Windows 7, 8, 10, and 11, and says a reboot is not required to apply icon changes. Compatibility can vary by Windows version and the resources used.
+- The release description states support for Windows 11, 10, 8, and 7, and says a reboot is not required to apply icon changes. Compatibility can vary by Windows version and the resources used.
 
 ### Resource path example
 
