@@ -47,3 +47,5 @@ Program Files/
 [https://github.com/skinpacks/IconPack-Maker](https://github.com/skinpacks/IconPack-Maker)
 
 To report a problem or request an improvement, [open an issue](https://github.com/skinpacks/IconPack-Maker/issues).
+
+https://skinpacks.com/
