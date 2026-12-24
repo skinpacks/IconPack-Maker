@@ -2,6 +2,8 @@
 
 **IconPack Maker** is a Windows desktop utility for creating Windows icon-pack installers from resource (`.res`) files.
 
+Website: https://skinpacks.com/download/icon-pack-installer-system/
+
 <img width="541" height="293" alt="IconPack Maker preview" src="https://github.com/user-attachments/assets/b2eb4468-12c7-459f-9229-37c78d5e5e89" />
 
 ## Download
