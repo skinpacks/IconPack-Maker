@@ -1,38 +1,49 @@
 # IconPack Maker
 
-IconPack Maker is a Windows desktop application for working with Windows icon packs.
-<img width="541" height="293" alt="d92vkk2-f0f7d915-71a6-4baf-a8ca-b9e89bbc7f20" src="https://github.com/user-attachments/assets/b2eb4468-12c7-459f-9229-37c78d5e5e89" />
+**IconPack Maker** is a Windows desktop utility for creating Windows icon-pack installers from resource (`.res`) files.
 
-With IconPack Maker you can create iconpack installer very fast and easy! just add your res files and create setup!
-you can add any res files you want  in folders: Windows, Program Files, System32, Branding and ect…
-just make sure to add res files with folders like this: Program Files\Windows Media Player\wmplayer.exe.res
-and just one installer support all os: win7/8/10/11, also no need to reboot to change icons!
-## Package contents
-
-The supplied distribution archive includes:
-
-- `IconPack Maker.exe` — application executable
-- NSIS installer and uninstaller scripts
-- Supporting utilities, plugins, resources, and documentation
-- Configuration file and icon assets
+<img width="541" height="293" alt="IconPack Maker preview" src="https://github.com/user-attachments/assets/b2eb4468-12c7-459f-9229-37c78d5e5e89" />
 
 ## Download
 
-The application ZIP has not yet been attached to this repository as a GitHub Release asset. Until a release is published, this repository contains project documentation only.
+[**Download IconPack Maker v1.0.0**](https://github.com/skinpacks/IconPack-Maker/releases/download/1.0.0/IconPack.Maker.zip)
 
-## Installation and use
+See the [Releases page](https://github.com/skinpacks/IconPack-Maker/releases) for downloads and future versions.
 
-1. Download the project package from the Releases section when a release asset is available.
-2. Extract the ZIP archive to a folder.
+## What it does
+
+- Creates an icon-pack installer from your `.res` resource files.
+- Lets you organize resources into paths such as `Windows`, `Program Files`, `System32`, and `Branding`.
+- Builds an installer that can include resources from multiple Windows locations.
+- The release description states support for Windows 7, 8, 10, and 11, and says a reboot is not required to apply icon changes. Compatibility can vary by Windows version and the resources used.
+
+### Resource path example
+
+Keep the resource's intended destination path in its folder structure. For example:
+
+```text
+Program Files/
+└── Windows Media Player/
+    └── wmplayer.exe.res
+```
+
+## Getting started
+
+1. Download the ZIP from the link above.
+2. Extract the archive to a folder.
 3. Run `IconPack Maker.exe`.
+4. Add and organize your `.res` files using their intended Windows paths.
+5. Build your icon-pack installer.
 
-The supplied package includes legacy Windows support information mentioning Windows 7 SP1, Windows 8/8.1, and Windows 10, for both 32-bit and 64-bit editions. Compatibility with newer Windows versions has not been independently verified.
+## Important notes
 
-## Notes
+- Creating or applying system icon packs can modify Windows resources, registry settings, and the icon cache. Back up important data and create a restore point before applying an icon pack.
+- Some installer operations may require administrator privileges.
+- The ZIP includes third-party tools, plugins, and libraries. Check their individual notices and license files before redistributing them.
+- Review the included `license.txt` for the project's distribution terms. No separate OSI-approved open-source license is declared here.
 
-- The provided archive contains third-party tools and libraries. Review their individual documentation and license files before redistribution.
-- The archive's top-level `Readme.txt` describes an NSIS process plugin rather than IconPack Maker, so it is not treated as the application's primary documentation.
+## Repository
 
-## Project
+[https://github.com/skinpacks/IconPack-Maker](https://github.com/skinpacks/IconPack-Maker)
 
-Repository: https://github.com/skinpacks/IconPack-Maker
+To report a problem or request an improvement, [open an issue](https://github.com/skinpacks/IconPack-Maker/issues).
